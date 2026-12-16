@@ -1,0 +1,16 @@
+#! /bin/bash
+
+# This is my second bash script. It asks:
+# the user for input, place input in a varible
+# display the variable contents in a string.
+
+echo "What is your name?"
+
+read name
+
+echo "What chapter are you on in Linux Basics?"
+
+read chapter
+
+echo "Welcome $name to Chapter $chapter of Linux Basics for beginner"
+
